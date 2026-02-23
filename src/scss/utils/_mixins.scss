@@ -1,0 +1,31 @@
+@use './variables' as *;
+
+@mixin neon-glow($color) {
+  text-shadow:
+    0 0 5px rgba($color, .8),
+    0 0 15px rgba($color, .6),
+    0 0 30px rgba($color, .4);
+}
+
+@mixin neon-border($color) {
+  box-shadow:
+    0 0 10px rgba($color, .6),
+    0 0 25px rgba($color, .4);
+}
+
+// DEGRADADO //
+
+@mixin overlay-gradient(
+  $direction: 95deg,
+  $dark: 0.85,
+  $medium: 0.8,
+  $light: 0.1
+) {
+
+  background: linear-gradient(
+    $direction,
+    rgba($color-bg-primary, $dark) 55%,
+    rgba($color-bg-primary, $medium) 60%,
+    rgba($color-bg-primary, $light) 100%
+  );
+}

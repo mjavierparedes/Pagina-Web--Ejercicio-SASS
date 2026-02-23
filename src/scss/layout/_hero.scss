@@ -1,0 +1,110 @@
+@use '../utils/variables' as *;
+@use '../utils/mixins' as *;
+@use '../base/container' as *;
+
+
+.hero {
+
+  background: url('../assets/img/car.jpg') center/cover no-repeat;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+
+
+.hero__overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+    @include overlay-gradient;
+}
+
+&__content {
+
+  position: relative;
+  z-index: 2;
+  padding-left: 0;
+}
+
+  &__tag {
+    color: #00ff88;
+    letter-spacing: 0.5rem;
+    font-family: $font-secondary;
+    font-size: 1.2rem;
+    padding: 1% 0 1% 0;
+
+  }
+
+
+&__title {
+
+  font-family: $font-primary;
+  font-size: $font-size-hero;
+  font-weight: $font-weight-bk;
+  line-height: 1.0;
+  display: flex;
+  flex-direction: column;
+  padding: 1rem 0 1rem 0;
+
+
+&--light {
+
+  color: $color-text-primary;
+ }
+
+&--neon {
+    color: $color-glow;
+    @include neon-glow($color-glow);
+  }
+}
+
+.hero__description {
+  font-family: $font-secondary;
+  font-size: $font-size-lg;
+  color: $color-text-primary;
+  max-width: 400px;
+}
+
+.hero__buttons {
+  
+  display: flex;
+  margin-top: 3rem;
+  gap: 1rem;
+}
+
+.btn {
+
+  padding: 0.9rem 2rem;
+  text-decoration: none;
+  transition: 0.3s ease;
+
+&--primary {
+
+  font-family: $font-primary;
+  font-weight: $font-weight-bd;
+  font-size: $font-size-sm;
+  background-color: $color-glow;
+ 
+  
+
+  &:hover {
+    @include neon-border($color-glow);
+    transform: scale(1.05);
+
+    
+  }
+}
+
+&--outline {
+  font-family: $font-primary;
+  font-weight: $font-weight-bd;
+  font-size: $font-size-sm;
+  border: 1.5px solid #555;
+  color: white;
+
+  &:hover {
+    border-color: #00ff88;
+    color: #00ff88;
+  }
+}
+}
+}

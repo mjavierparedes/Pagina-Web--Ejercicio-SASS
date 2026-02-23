@@ -1,0 +1,58 @@
+/* PALETA PRINCIPAL */
+
+$color-bg-primary:#111319;
+$color-bg-secondary:#23272f;
+
+/* COLORES TIPOGRAFÍA */
+
+$color-text-primary: #f0f2f0;   // Titulos , parrafos
+$color-text-nav: #838b9b;       // Navegacion botones
+$color-glow: #00e654;            // Titulos , subtitulos, antetitulos
+
+/* TIPOGRAFÍA */
+
+$font-primary: 'Orbitron', sans-serif;     // Logotipo y titulos de mayor jerarquia 
+$font-secondary: 'Rajdhani', sans-serif;   // NAV y parrafos
+
+// WEIGHT TIPOGRAFY //
+
+$font-weight-lg: 300;
+$font-weight-rg: 400;
+$font-weight-md: 500;
+$font-weight-sb: 600;
+$font-weight-bd: 700;
+$font-weight-eb: 800;
+$font-weight-bk: 900;
+
+
+// TAMAÑOS //
+
+$font-size-sm: 14px;
+$font-size-md: 16px;
+$font-size-lg: 25px;
+$font-size-xl: 35px;
+$font-size-hero: 6rem;
+
+/* LOGOTIPO */
+
+$font-size-logo: 25px;
+
+
+/* =================================
+   📏 SPACING
+================================= */
+
+$spacing-1: 8px;
+$spacing-2: 16px;
+$spacing-3: 24px;
+$spacing-4: 40px;
+$spacing-5: 80px;
+
+
+/* =================================
+   📱 BREAKPOINTS
+================================= */
+
+$bp-tablet: 768px;
+$bp-desktop: 1024px;
+$bp-wide: 1440px;

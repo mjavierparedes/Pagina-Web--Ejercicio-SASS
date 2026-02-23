@@ -1,0 +1,171 @@
+@charset "UTF-8";
+/* PALETA PRINCIPAL */
+/* COLORES TIPOGRAFÍA */
+/* TIPOGRAFÍA */
+/* LOGOTIPO */
+/* =================================
+   📏 SPACING
+================================= */
+/* =================================
+   📱 BREAKPOINTS
+================================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.container {
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.hero {
+  background: url("../assets/img/car.jpg") center/cover no-repeat;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+}
+.hero .hero__overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(95deg, rgba(17, 19, 25, 0.85) 55%, rgba(17, 19, 25, 0.8) 60%, rgba(17, 19, 25, 0.1) 100%);
+}
+.hero__content {
+  position: relative;
+  z-index: 2;
+  padding-left: 0;
+}
+.hero__tag {
+  color: #00ff88;
+  letter-spacing: 0.5rem;
+  font-family: "Rajdhani", sans-serif;
+  font-size: 1.2rem;
+  padding: 1% 0 1% 0;
+}
+.hero__title {
+  font-family: "Orbitron", sans-serif;
+  font-size: 6rem;
+  font-weight: 900;
+  line-height: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 1rem 0 1rem 0;
+}
+.hero__title--light {
+  color: #f0f2f0;
+}
+.hero__title--neon {
+  color: #00e654;
+  text-shadow: 0 0 5px rgba(0, 230, 84, 0.8), 0 0 15px rgba(0, 230, 84, 0.6), 0 0 30px rgba(0, 230, 84, 0.4);
+}
+.hero .hero__description {
+  font-family: "Rajdhani", sans-serif;
+  font-size: 25px;
+  color: #f0f2f0;
+  max-width: 400px;
+}
+.hero .hero__buttons {
+  display: flex;
+  margin-top: 3rem;
+  gap: 1rem;
+}
+.hero .btn {
+  padding: 0.9rem 2rem;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+.hero .btn--primary {
+  font-family: "Orbitron", sans-serif;
+  font-weight: 700;
+  font-size: 14px;
+  background-color: #00e654;
+}
+.hero .btn--primary:hover {
+  box-shadow: 0 0 10px rgba(0, 230, 84, 0.6), 0 0 25px rgba(0, 230, 84, 0.4);
+  transform: scale(1.05);
+}
+.hero .btn--outline {
+  font-family: "Orbitron", sans-serif;
+  font-weight: 700;
+  font-size: 14px;
+  border: 1.5px solid #555;
+  color: white;
+}
+.hero .btn--outline:hover {
+  border-color: #00ff88;
+  color: #00ff88;
+}
+
+.navbar {
+  width: 100%;
+  height: 8%;
+  position: fixed;
+  z-index: 50;
+}
+.navbar--transparent {
+  background: rgba(17, 19, 25, 0.3);
+  backdrop-filter: blur(15px);
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+}
+.navbar__container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 1%;
+}
+.navbar__logo {
+  font-family: "Orbitron", sans-serif;
+  font-weight: 800;
+  font-size: 25px;
+  letter-spacing: 1.5px;
+  gap: 0.5rem;
+}
+.navbar__logo--primary {
+  color: #00e654;
+  text-shadow: 0 0 5px rgba(0, 230, 84, 0.8), 0 0 15px rgba(0, 230, 84, 0.6), 0 0 30px rgba(0, 230, 84, 0.4);
+}
+.navbar__logo--secondary {
+  color: #f0f2f0;
+}
+.navbar__menu {
+  display: flex;
+  gap: 32px;
+}
+.navbar__link {
+  font-family: "Rajdhani", sans-serif;
+  color: #838b9b;
+  font-weight: 600;
+  letter-spacing: 2px;
+  font-size: 1.125rem;
+}
+.navbar__link:hover {
+  color: #00e654;
+}
+.navbar__button {
+  padding: 10px 30px 10px 30px;
+  border-color: #00e654;
+  border-style: solid;
+  border-width: thin;
+  color: #00e654;
+  font-family: "Orbitron", sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: 0.7px;
+  transition: 0.3s ease;
+}
+.navbar__button:hover {
+  background-color: #00e654;
+  color: #111319;
+}/*# sourceMappingURL=main.css.map */
